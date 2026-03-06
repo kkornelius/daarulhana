@@ -1,0 +1,22 @@
+# Ignore PHPStorm project files
+.idea/
+
+# Composer dependencies
+/vendor/
+
+# Node modules if any
+/node_modules/
+
+# Logs and database files
+*.log
+*.sql
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# XAMPP backups
+*.zip
+
+# Uploaded files (should be handled with caution)
+/uploads/
